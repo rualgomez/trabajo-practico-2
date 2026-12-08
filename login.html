@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="./node_modules/bootstrap/dist/css/bootstrap.css"
+    />
+    <link rel="stylesheet" href="./styles/styles.css" />
+    <title>RAG Academia de Informática | Login</title>
+    <link rel="icon" href="./src/logo.svg" />
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+    <!-- Header -->
+    <header class="header-rag border-bottom border-warning border-3 shadow-sm mb-4">
+      <div class="container py-3 d-flex align-items-center">
+        <a href="./login.html">
+          <img
+            src="./src/logo.svg"
+            alt="RAG Academia de Informática"
+            height="80"
+          />
+        </a>
+      </div>
+    </header>
+
+    <main class="container flex-grow-1">
+      <div class="row justify-content-center">
+        <div class="col-md-7 col-lg-5">
+          <div class="card p-4 shadow my-4">
+            <h1 class="h3 mb-1 text-center">Iniciar sesión</h1>
+            <p class="text-muted text-center mb-4">Ingresá tus datos para inscribirte a los cursos</p>
+
+            <form id="formLogin" novalidate>
+              <!-- Nombres -->
+              <div class="mb-3">
+                <label class="form-label" for="nombres">Nombres</label>
+                <input
+                  class="form-control"
+                  type="text"
+                  id="nombres"
+                  maxlength="30"
+                  placeholder="Tus nombres"
+                  autocomplete="given-name"
+                />
+                <div class="invalid-feedback" id="error-nombres"></div>
+              </div>
+
+              <!-- Apellido -->
+              <div class="mb-3">
+                <label class="form-label" for="apellido">Apellido</label>
+                <input
+                  class="form-control"
+                  type="text"
+                  id="apellido"
+                  maxlength="20"
+                  placeholder="Tu apellido"
+                  autocomplete="family-name"
+                />
+                <div class="invalid-feedback" id="error-apellido"></div>
+              </div>
+
+              <!-- Login -->
+              <div class="mb-4">
+                <label class="form-label" for="login">Login</label>
+                <input
+                  class="form-control"
+                  type="password"
+                  id="login"
+                  maxlength="11"
+                  placeholder="Tu contraseña"
+                  autocomplete="current-password"
+                />
+                <div class="invalid-feedback" id="error-login"></div>
+              </div>
+
+              <button class="btn btn-warning w-100 fw-semibold" type="submit">Ingresar</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </main>
+    <!-- Footer -->
+    <footer
+      class="footer-rag pt-4 pb-3 text-white border-top border-warning border-4"
+    >
+      <div class="container">
+        <div class="row gy-4 align-items-center">
+          <!-- Marca -->
+          <div class="col-md-5 text-center text-md-start">
+            <h3 class="h4 fw-bold mb-1">RAG</h3>
+            <p class="mb-1 text-uppercase small texto-espaciado">
+              Academia de Informática
+            </p>
+            <p class="mb-0 text-warning fw-semibold">Mar del Plata</p>
+          </div>
+
+          <!-- Contacto -->
+          <div class="col-md-7">
+            <ul class="list-unstyled mb-0 d-flex flex-column flex-md-row justify-content-md-end gap-3 text-center">
+              <li>
+                <span class="d-block small text-warning fw-semibold">Tel.</span>
+                <a class="link-light text-decoration-none" href="tel:+542234241123">0223 4241123</a>
+              </li>
+              <li>
+                <span class="d-block small text-warning fw-semibold">Facebook</span>
+                <a class="link-light text-decoration-none" href="mailto:ragacademia@gmail.com">ragacademia@gmail.com</a>
+              </li>
+              <li>
+                <span class="d-block small text-warning fw-semibold">X</span>
+                <a class="link-light text-decoration-none" href="https://x.com/ragacademia" target="_blank" rel="noopener">@ragacademia</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <hr class="border-light opacity-25 my-3" />
+        <p class="text-center small mb-0 opacity-75">
+          &copy; 2026 RAG Academia de Informática - Mar del Plata
+        </p>
+      </div>
+    </footer>
+
+    <script src="./apps/login.js" type="module"></script>
+  </body>
+</html>

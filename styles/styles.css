@@ -1,0 +1,60 @@
+/* ==========================================
+   RAG Academia de Informática - Estilos propios
+   (se cargan después de Bootstrap)
+   ========================================== */
+
+:root {
+  --rag-azul: #1e3a8a;
+  --rag-celeste: #0ea5e9;
+  --rag-amarillo: #fbbf24;
+}
+
+body {
+  background-color: #f8fafc;
+}
+
+/* ---------- Header ---------- */
+.header-rag {
+  background-color: #ffffff;
+}
+
+.header-rag img {
+  transition: transform 0.2s ease;
+}
+
+.header-rag img:hover {
+  transform: scale(1.03);
+}
+
+/* ---------- Títulos ---------- */
+h1,
+h2 {
+  color: var(--rag-azul);
+}
+
+/* ---------- Cards de cursos ---------- */
+#ofertaCursos .card {
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+#ofertaCursos .col-sm-6 .card:not(.opacity-50):hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0.5rem 1rem rgba(30, 58, 138, 0.15);
+}
+
+/* ---------- Login ---------- */
+#formLogin .form-control:focus {
+  border-color: var(--rag-celeste);
+  box-shadow: 0 0 0 0.25rem rgba(14, 165, 233, 0.25);
+}
+
+/* ---------- Footer ---------- */
+.footer-rag {
+  background-color: var(--rag-azul);
+}
+
+.texto-espaciado {
+  letter-spacing: 2px;
+}

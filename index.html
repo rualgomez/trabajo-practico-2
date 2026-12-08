@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="./node_modules/bootstrap/dist/css/bootstrap.css"
+    />
+    <link rel="stylesheet" href="./styles/styles.css" />
+    <title>RAG Academia de Informática | Inscripción a cursos</title>
+    <link rel="icon" href="./src/logo.svg" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header-rag border-bottom border-warning border-3 shadow-sm mb-4">
+      <div class="container py-3 d-flex align-items-center justify-content-between">
+        <a href="./index.html">
+          <img
+            src="./src/logo.svg"
+            alt="RAG Academia de Informática"
+            height="80"
+          />
+        </a>
+        <button class="btn btn-outline-secondary btn-sm" id="cerrarSesion">Cerrar sesión</button>
+      </div>
+    </header>
+
+    <div class="container">
+      <h1 class="mb-4">Inscripción a cursos</h1>
+
+      <!-- Estudiante -->
+      <div class="mb-3 card p-4 shadow">
+        <label class="form-label" for="nombreEstudiante">Nombre del estudiante</label>
+        <input
+          class="form-control"
+          type="text"
+          id="nombreEstudiante"
+          placeholder="Tu nombre y apellido"
+        />
+      </div>
+
+      <!-- Cursos disponibles -->
+      <h2 class="mt-5">Cursos disponibles</h2>
+      <p class="text-muted">
+        Cada curso tiene dos fechas de inicio. Elegí una y presioná
+        <strong>Confirmar</strong>.
+      </p>
+      <div class="row g-4" id="ofertaCursos">
+        <!-- cards de los cursos -->
+      </div>
+
+      <!-- Listado de cursos -->
+      <div class="mt-5">
+        <h2>Mis cursos</h2>
+        <ul class="list-group" id="listadoCursos">
+          <!-- items de curso -->
+        </ul>
+      </div>
+
+      <!-- Resumen final -->
+      <div class="mt-5 card p-4 shadow border-primary">
+        <h2 class="h4">Resumen de inscripción</h2>
+        <p class="fw-bold mb-2" id="resumenEstudiante">
+          <!-- estudiante y cantidad de cursos -->
+        </p>
+        <ul id="resumenCursos">
+          <!-- cursos inscriptos -->
+        </ul>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer
+      class="footer-rag mt-5 pt-4 pb-3 text-white border-top border-warning border-4"
+    >
+      <div class="container">
+        <div class="row gy-4 align-items-center">
+          <!-- Marca -->
+          <div class="col-md-5 text-center text-md-start">
+            <h3 class="h4 fw-bold mb-1">RAG</h3>
+            <p class="mb-1 text-uppercase small texto-espaciado">
+              Academia de Informática
+            </p>
+            <p class="mb-0 text-warning fw-semibold">Mar del Plata</p>
+          </div>
+
+          <!-- Contacto -->
+          <div class="col-md-7">
+            <ul class="list-unstyled mb-0 d-flex flex-column flex-md-row justify-content-md-end gap-3 text-center">
+              <li>
+                <span class="d-block small text-warning fw-semibold">Tel.</span>
+                <a class="link-light text-decoration-none" href="tel:+542234241123">0223 4241123</a>
+              </li>
+              <li>
+                <span class="d-block small text-warning fw-semibold">Facebook</span>
+                <a class="link-light text-decoration-none" href="mailto:ragacademia@gmail.com">ragacademia@gmail.com</a>
+              </li>
+              <li>
+                <span class="d-block small text-warning fw-semibold">X</span>
+                <a class="link-light text-decoration-none" href="https://x.com/ragacademia" target="_blank" rel="noopener">@ragacademia</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <hr class="border-light opacity-25 my-3" />
+        <p class="text-center small mb-0 opacity-75">
+          &copy; 2026 RAG Academia de Informática - Mar del Plata
+        </p>
+      </div>
+    </footer>
+
+
+    <script src="./apps/app.js" type="module"></script>
+  </body>
+</html>
